@@ -691,3 +691,7 @@ input:focus, select:focus, textarea:focus { outline: 0; border-color: var(--blue
 @media (max-width: 960px) {
   .brand .logo, .header.solid .brand .logo { height: 36px; }
 }
+
+/* Home hero logo panel: the sweep + star extend top-right of the image, so centre the
+   wordmark optically — more padding on the left/bottom, less on the right/top. */
+.hero-logo { padding: 20px 14px 25px 54px; display: flex; align-items: center; justify-content: center; }
