@@ -5,7 +5,9 @@ import Footer from './components/Footer.jsx';
 import Home from './pages/Home.jsx';
 import About from './pages/About.jsx';
 import Directors from './pages/Directors.jsx';
-import ServicePage from './pages/ServicePage.jsx';
+import ManagementConsultancy from './pages/ManagementConsultancy.jsx';
+import EngineeringConsultancy from './pages/EngineeringConsultancy.jsx';
+import ProjectManagement from './pages/ProjectManagement.jsx';
 import Manufacturing from './pages/Manufacturing.jsx';
 import CapabilityDetail from './pages/CapabilityDetail.jsx';
 import Fabrication from './pages/Fabrication.jsx';
@@ -44,9 +46,9 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/board-of-directors" element={<Directors />} />
-          <Route path="/management-consultancy" element={<ServicePage slug="management-consultancy" />} />
-          <Route path="/engineering-consultancy" element={<ServicePage slug="engineering-consultancy" />} />
-          <Route path="/project-management" element={<ServicePage slug="project-management" />} />
+          <Route path="/management-consultancy" element={<ManagementConsultancy />} />
+          <Route path="/engineering-consultancy" element={<EngineeringConsultancy />} />
+          <Route path="/project-management" element={<ProjectManagement />} />
           <Route path="/manufacturing" element={<Manufacturing />} />
           <Route path="/manufacturing/:slug" element={<CapabilityDetail />} />
           <Route path="/fabrication-precision-engineering" element={<Fabrication />} />

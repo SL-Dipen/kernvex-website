@@ -52,7 +52,7 @@ export default function Careers() {
                 </div>
                 <Field as="div" label="Area of interest" required error={err.area}><Select label="Area of interest" value={f.area} onChange={(v) => setF((p) => ({ ...p, area: v }))} options={AREAS} invalid={!!err.area} /></Field>
                 <Field label="Message"><textarea rows="4" value={f.message} onChange={set('message')} /></Field>
-                <Field label="Résumé / CV" full><FileDrop files={files} setFiles={setFiles} /></Field>
+                <Field label="Resume / CV" full><FileDrop files={files} setFiles={setFiles} /></Field>
                 <label className={`consent ${err.consent ? 'has-error' : ''}`}><input type="checkbox" checked={f.consent} onChange={set('consent')} /><span>I consent to KERNVEX storing my details for recruitment purposes.</span></label>
                 {err.consent && <small className="err">{err.consent}</small>}
                 <Btn type="submit" icon="arrow">Submit application</Btn>

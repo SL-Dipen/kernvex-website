@@ -131,6 +131,63 @@ export const IMAGES = {
     U('1747999827332-163aa33cd597', 'TECNIC Bioprocess Solutions', 'a-man-measures-a-metal-component-carefully-EA7QL-GJWRM', 'Dimensional inspection of a component'),
     U('1563448448467-7fc866d214bb', 'Aswin Anand', 'gray-dial-caliper-0Hmh461Goog', 'Dial caliper'),
   ],
+  // ---- Management consultancy ----
+  strategy: [
+    U('1758873269181-270f5b7fc6aa', 'Vitaly Gariev', 'woman-presenting-a-business-strategy-to-colleagues-NNFACGKyzZw', 'Business strategy presentation'),
+    U('1758873269013-d914addd5d3b', 'Vitaly Gariev', 'man-presenting-ideas-on-whiteboard-to-colleagues-QiUWAuFleVg', 'Presenting ideas on a whiteboard'),
+    U('1758691736872-61a1f75fe2d5', 'Vitaly Gariev', 'team-collaborating-with-sticky-notes-on-glass-wall-TSyD0nGc0Bs', 'Team planning with sticky notes'),
+    U('1532622785990-d2c36a76f5a6', 'Kaleidico', 'two-people-drawing-on-whiteboard-26MJGnCM0Wc', 'Process mapping on a whiteboard'),
+    U('1581091877018-dac6a371d50f', 'ThisisEngineering', 'two-colleagues-discussing-ideas-at-whiteboard-uOhBxB23Wao', 'Engineers discussing ideas at a whiteboard'),
+  ],
+  analytics: [
+    U('1551288049-bebda4e38f71', 'Luke Chesser', 'graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00', 'Performance analytics dashboard'),
+    U('1763038311036-6d18805537e5', 'Apex Virtual Education', 'woman-working-on-laptop-with-charts-and-graphs-KNQUEQwTCY4', 'Reviewing charts and graphs'),
+    U('1686061594225-3e92c0cd51b0', '1981 Digital', 'a-computer-screen-with-a-bunch-of-data-on-it-bMWHu8wU1Vk', 'Operational data on screen'),
+  ],
+  operations: [
+    U('1761195696590-3490ea770aa1', 'Trans Russia', 'men-observe-automated-conveyor-belt-system-in-warehouse-4nfPgBofTs4', 'Reviewing an automated conveyor system'),
+    U('1598299803204-b73796f43289', 'Sam Moghadam', 'man-operating-industrial-factory-machinery-bN_aaTKfwM0', 'Operator running factory machinery'),
+  ],
+  partnership: [
+    U('1758519288905-38b7b00c1023', 'Vitaly Gariev', 'two-businessmen-shaking-hands-across-a-table-lZXX-QVdyXY', 'Business partners shaking hands'),
+    U('1521791136064-7986c2920216', 'Cytonn Photography', 'two-people-shaking-hands-n95VMLxqM2I', 'Agreement handshake'),
+  ],
+  // ---- Engineering consultancy ----
+  drawing: [
+    U('1503387837-b154d5074bd2', 'Daniel McCullough', 'person-drafting-on-blueprint--FPFq_trr2Y', 'Drafting on a blueprint'),
+    U('1581092160562-40aa08e78837', 'ThisisEngineering', 'engineer-measuring-technical-drawings-on-desk-WDCE0T4khsE', 'Engineer measuring technical drawings'),
+    U('1603901622056-0a5bee231395', 'Lucas Kepner', 'architectural-blueprints-with-drafting-tools-Yn8D5B8C-eY', 'Blueprints and drafting tools'),
+    U('1764740109279-c7a8abd78821', 'Vooglam Eyewear', 'desk-with-laptop-blueprints-and-tools-0dhIl78b__o', 'Design desk with laptop and drawings'),
+  ],
+  prototype: [
+    U('1758387933125-5ac945b4e2cd', 'Jakub Żerdzicki', 'close-up-of-a-3d-printer-in-operation-IrpcG2ZcOuM', '3D printer producing a prototype'),
+    U('1611117775350-ac3950990985', 'Minku Kang', '3d-printers-creating-blue-plastic-cylinders-aCniNTiIFd8', 'Row of 3D printers making parts'),
+    U('1758435170505-e9b2772348c1', 'Jakub Żerdzicki', '3d-printer-with-orange-accents-on-workbench-gJ8bkUlUFkY', 'Prototype printer on a workbench'),
+  ],
+  testing: [
+    U('1581092160607-ee22621dd758', 'ThisisEngineering', 'student-operating-machinery-in-engineering-workshop-omrpeqLz6Po', 'Engineer testing in a workshop'),
+    U('1581092334651-ddf26d9a09d0', 'ThisisEngineering', 'man-in-brown-jacket-using-a-machine-fr5h_07OrPI', 'Engineer operating test equipment'),
+    U('1745571479662-54a2ad1c747f', 'Maxim Tolchinskiy', 'someone-is-working-on-a-circuit-board-Ila_9WOmPHA', 'Testing an electronic assembly'),
+  ],
+  // ---- Project management ----
+  site: [
+    U('1768926968986-a88590ce5025', 'Wasif Ali', 'construction-workers-in-hard-hats-and-safety-vests-on-site-fBtNXtM4o3k', 'Site team in hard hats and safety vests'),
+    U('1716037991590-c975184b37df', 'Wesley Pacífico', 'a-woman-wearing-a-hard-hat-holding-a-piece-of-paper-MThcHX1xBAs', 'Engineer reviewing plans on site'),
+    U('1786744026397-32dade526eaa', 'Florian Haider', 'industrial-construction-site-from-above-seHtvl29J78', 'Aerial view of an industrial construction site'),
+    U('1742112125630-dd2955dd6120', 'RONNAKORN TRIRAGANON', 'construction-workers-are-inspecting-plans-on-the-jobsite-tEepjQhromE', 'Inspecting plans on the jobsite'),
+  ],
+  planning: [
+    U('1608303588026-884930af2559', 'Pedro Miranda', 'people-reviewing-architectural-blueprints-on-desk-3QzMBrvCeyQ', 'Team reviewing project drawings'),
+    U('1531403009284-440f080d1e12', 'Alvaro Reyes', 'person-working-on-blue-and-white-paper-on-board-qWwpHwip31M', 'Project planning board'),
+    U('1768055105012-4c53791b2877', 'Jakub Żerdzicki', 'hand-checking-off-items-on-a-to-do-list-fXlL5I0IvK0', 'Checking off project tasks'),
+    U('1758873272412-7166447a94ae', 'Vitaly Gariev', 'two-people-discussing-a-diagram-on-a-chalkboard-wall-1tWSpIVPi78', 'Discussing a project diagram'),
+  ],
+  install: [
+    U('1581091212991-8891c7d4bd9b', 'ThisisEngineering', 'engineers-working-in-automotive-factory-WjOWazUPAss', 'Engineers commissioning factory equipment'),
+    U('1496247749665-49cf5b1022e9', 'Ant Rozetsky', 'interior-of-large-industrial-factory-SLIFI67jv5k', 'Large industrial production hall'),
+    U('1717386255773-a456c611dc4e', 'Homa Appliances', 'industrial-manufacturing-machine-control-panel-_XDK4naBbgw', 'Machine control panel at handover'),
+    U('1768128834406-f5b1b962af9d', 'waa towaw', 'industrial-plant-illuminated-at-night-with-complex-machinery-qObu9oxpjSs', 'Industrial plant at night'),
+  ],
   // person: intentionally empty — director portraits must be company-supplied.
 };
 

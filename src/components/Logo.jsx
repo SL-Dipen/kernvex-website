@@ -30,16 +30,14 @@ export default function Logo({ onDark = false, tagline = true, height = 44 }) {
         <text x="0" y="72" fontFamily="Manrope, Inter, sans-serif" fontWeight="800" fontSize="52" letterSpacing="1" fill={ink}>
           KERN<tspan fill={ink}>VEX</tspan>
         </text>
-        <rect x="6" y="52" width="26" height="5" fill="#1d6dff" />
-        <rect x="238" y="54" width="30" height="5" fill="#1d6dff" transform="rotate(-0)" />
       </g>
       {tagline && (
         <g fill={onDark ? '#c7d2e6' : '#1a1f2b'}>
           <rect x="6" y="92" width="38" height="1.6" fill="#1d6dff" />
-          <text x="54" y="96" fontFamily="Inter, sans-serif" fontWeight="500" fontSize="8.4" letterSpacing="3.4">
+          <text x="54" y="96" fontFamily="Inter, sans-serif" fontWeight="500" fontSize="8.4" textLength="222" lengthAdjust="spacing">
             WHERE ENGINEERING BECOMES ART
           </text>
-          <rect x="284" y="92" width="38" height="1.6" fill="#1d6dff" />
+          <rect x="286" y="92" width="38" height="1.6" fill="#1d6dff" />
         </g>
       )}
     </svg>
