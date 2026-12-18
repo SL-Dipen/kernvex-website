@@ -45,7 +45,7 @@ export default function Home() {
               <Btn to="/request-quotation" variant="ghost" icon="upload">Request a Quote</Btn>
             </div>
           </div>
-          <div className="hero-logo rise" style={{ '--d': '500ms' }}><Logo onDark height={78} /></div>
+          <div className="hero-logo rise" style={{ '--d': '500ms' }}><Logo onDark height={76} /></div>
         </div>
         <div className="container hero-stats rise" style={{ '--d': '620ms' }}>
           <div><strong>6</strong><span>Business divisions</span></div>

@@ -681,3 +681,13 @@ input:focus, select:focus, textarea:focus { outline: 0; border-color: var(--blue
   .duo { padding-bottom: 50px; } .duo > .visual:first-child { width: 88%; }
   .glance span { font-size: .78rem; }
 }
+
+/* ---------- logo sizing & optical centring ----------
+   The artwork's sweep sits above the wordmark, so the visual weight is in the lower ~60% of the image.
+   Nudge it up a little so the lettering lines up with the nav text, and shrink smoothly with the header. */
+.logo { height: var(--logo-h, 44px); width: auto; display: block; }
+.brand .logo { transform: translateY(-3px); transition: height .4s var(--ease), transform .4s var(--ease); }
+.header.solid .brand .logo { height: 38px; transform: translateY(-3px); }
+@media (max-width: 960px) {
+  .brand .logo, .header.solid .brand .logo { height: 36px; }
+}

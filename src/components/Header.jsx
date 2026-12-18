@@ -84,7 +84,7 @@ export default function Header() {
       <a href="#main" className="skip">Skip to content</a>
       <header className={`header ${scrolled || solidTop ? 'solid' : ''} ${open ? 'open' : ''}`}>
         <div className="container header-in">
-          <Link to="/" className="brand" aria-label="KERNVEX home"><Logo onDark tagline={false} height={38} /></Link>
+          <Link to="/" className="brand" aria-label="KERNVEX home"><Logo onDark height={44} /></Link>
           <nav className="nav" aria-label="Primary">
             <Drop label="Company" items={COMPANY} />
             <Drop label="Solutions" items={SOLUTIONS} />

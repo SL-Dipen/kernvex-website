@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container footer-grid">
         <div className="footer-brand">
-          <Logo onDark height={52} />
+          <Logo onDark height={58} />
           <p>{BRAND.positioning}</p>
           <Btn to="/request-quotation">Request a Quote</Btn>
         </div>

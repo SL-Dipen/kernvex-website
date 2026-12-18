@@ -10,7 +10,7 @@ React + Vite, frontend only. `npm install`, then `npm run dev` (http://localhost
   "Illustrative" on the site. The full register is visible at `/image-credits`.
   To use a genuine KERNVEX photo, put it in `public/images/` and give the entry `src: '/images/…'`.
 - Director portraits are deliberately placeholders — company-supplied only (Appendix D).
-- Logo: `src/components/Logo.jsx` is an SVG rendition — replace with the master logo file when supplied.
+- Logo: supplied master in `brand/kernvex-logo-master.jpg`. Web variants in `public/`: `logo.png` (transparent, light backgrounds) and `logo-light.png` (dark backgrounds: black lettering shown white, blue unchanged). Used via `src/components/Logo.jsx`. Swap in an SVG master when KERNVEX supplies one.
 - Smooth scrolling: `src/components/SmoothScroll.jsx` (Lenis; disabled for reduced-motion users).
 
 ## Demo behaviour
